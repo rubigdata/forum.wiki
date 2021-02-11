@@ -11,6 +11,8 @@ Possible issues:
 1. You may need to do sudo docker - if so, add yourself to the docker group according to the instructions in __Q2__.
 1. The Docker server is not yet started - look in the system tray to find the Docker icon.
 
+---
+
 __Q2:__ How do I put myself in the `docker` group?
 
 __A2:__
