@@ -10,6 +10,10 @@ Click on `<> Code` first. Then click on the green Code with the download symbol.
 
 ![Screenshot](https://matrix-client.matrix.org/_matrix/media/r0/download/matrix.org/rkpDMHkJWpvwBRTlyHNLxNfO)
 
+Then use `git clone <URL>` where URL is the pasted one.
+Use the HTTPS URL if you do not mind typing username/password.
+Use the SSH URL if you do but do not mind setting up SSH keys.
+
 ---
 
 _Feel free to add Q&A pairs to the list!_
