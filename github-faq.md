@@ -6,6 +6,8 @@ __A1:__
 You can open the URL, navigate there from the settings or type the URL manually;
 If your repository has URL `https://github.com/rubigdata/bigdata-blog-2021-NoxDecima/` your `index.md` rendered as `index.html` can be found at `https://rubigdata.github.io/bigdata-blog-2021-NoxDecima/`.
 
+Settings screenshot (click on the little wheel icon to get there):
+
 ![Screenshot from chat](https://matrix-client.matrix.org/_matrix/media/r0/download/matrix.org/RJNoHevSlFhgcengLrgrGyzx)
 
 ---
@@ -20,8 +22,11 @@ Use `[anchor text](page.html)` to link to a page rendered from `page.md`. Use re
 __Q3:__ How do I know if rendering has completed?
 
 __A3:__
+After a commit has been pushed, you see the commit hash in the git UI:
 
 ![Not done screenshot](https://matrix-client.matrix.org/_matrix/media/r0/download/matrix.org/IztvSwpyHxMJCpwpLqgHBjyf?width=800&height=600)
+
+When rendering by Jekyll has completed, you see a green checkmark in front of the commit hash:
 
 ![Done screenshot](https://matrix-client.matrix.org/_matrix/media/r0/thumbnail/matrix.org/dutCeGQvLHxPFNBCHhnhbRdt?width=800&height=600)
 
