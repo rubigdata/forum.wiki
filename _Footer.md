@@ -1,1 +1,1 @@
-_Cannot find the answer you need? Try the [Matrix Lab Sessions room](https://matrix.to/#/#rubd:matrix.org)_
+_Cannot find the answer you need? Find help in the [Matrix Lab Sessions room](https://matrix.to/#/#rubd:matrix.org)._
