@@ -6,6 +6,8 @@ __A1:__
 You can open the URL, navigate there from the settings or type the URL manually;
 If your repository has URL `https://github.com/rubigdata/bigdata-blog-2021-NoxDecima/` your `index.md` rendered as `index.html` can be found at `https://rubigdata.github.io/bigdata-blog-2021-NoxDecima/`.
 
+![Screenshot from chat](https://matrix-client.matrix.org/_matrix/media/r0/download/matrix.org/RJNoHevSlFhgcengLrgrGyzx)
+
 ---
 
 __Q2:__ How do I link between pages on my rendered HTML blog?
@@ -18,7 +20,10 @@ Use `[anchor text](page.html)` to link to a page rendered from `page.md`. Use re
 __Q3:__ How do I know if rendering has completed?
 
 __A3:__
-_TBD_
+
+![Not done screenshot](https://matrix-client.matrix.org/_matrix/media/r0/download/matrix.org/IztvSwpyHxMJCpwpLqgHBjyf?width=800&height=600)
+
+![Done screenshot](https://matrix-client.matrix.org/_matrix/media/r0/thumbnail/matrix.org/dutCeGQvLHxPFNBCHhnhbRdt?width=800&height=600)
 
 ---
 
