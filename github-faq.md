@@ -19,9 +19,16 @@ Use `[anchor text](page.html)` to link to a page rendered from `page.md`. Use re
 
 ---
 
-__Q3:__ How do I know if rendering has completed?
+__Q3:__ How do I show images on my rendered HTML blog?
 
-__A3:__
+__A3:__ 
+Use `[anchor text](image.png)` just like linking to a page. Do not include `/docs/` (unless you modified the Github repo settings to use a branch). You put the image `image.png` in your docs folder
+
+---
+
+__Q4:__ How do I know if rendering has completed?
+
+__A4:__
 After a commit has been pushed, you see the commit hash in the git UI:
 
 ![Not done screenshot](https://matrix-client.matrix.org/_matrix/media/r0/download/matrix.org/IztvSwpyHxMJCpwpLqgHBjyf?width=800&height=600)
