@@ -40,4 +40,9 @@ When rendering by Jekyll has completed, you see a green checkmark in front of th
 
 ---
 
+__Q5:__ How do I run Jekyll?
+
+__A5:__
+While you _can_ run Jekyll locally, this is not covered in the course, and not necessary either - Github pages runs Jekyll for you, and also puts the HTML files in the right place. See also FAQ __Q1__ above.
+
 _Feel free to add Q&A pairs_
