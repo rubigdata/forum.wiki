@@ -22,7 +22,8 @@ Use `[anchor text](page.html)` to link to a page rendered from `page.md`. Use re
 __Q3:__ How do I show images on my rendered HTML blog?
 
 __A3:__ 
-Use `[anchor text](image.png)` just like linking to a page. Do not include `/docs/` (unless you modified the Github repo settings to use a branch). You put the image `image.png` in your docs folder
+Use `[anchor text](image.png)` just like linking to a page. Do not include `/docs/` (unless you modified the Github repo settings to use a branch). You put the image `image.png` in your docs folder.
+For assignment 2 and later, you still put the image in your big-data-2021-name docs folder (do not link from other repositories since it is error prone).
 
 ---
 
