@@ -3,6 +3,7 @@ Feel free to help create a useful resource for this and future cohorts of studen
 
 ## Frequently Asked Questions
 
++ [UNIX](unix-faq)
 + [Github](github-faq)
 + [Git](git-faq)
 + [Docker](docker-faq)
