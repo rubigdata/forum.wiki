@@ -55,6 +55,8 @@ You can exchange files between the host and the container in three different way
 
  3. Third option, not possible in the Huygens terminal rooms: Create a directory `${HOME}/bigdata` in your homedir that you share with the Docker container using the `-v` flag to the docker run command.
 
+4. Use a git repo checked out on host and inside container. Note that the course container does not install git so you'd have to add it. 
+
 ---
 
 _Please add a Q&A pair when you have seen a question and know the answer!_
