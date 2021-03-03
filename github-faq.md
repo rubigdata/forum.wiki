@@ -1,6 +1,6 @@
 # Github FAQ
 
-#### Q1:How do I find rendered pages?
+#### Q1: How do I find rendered pages?
 
 You can open the URL, navigate there from the settings or type the URL manually;
 If your repository has URL `https://github.com/rubigdata/bigdata-blog-2021-NoxDecima/` your `index.md` rendered as `index.html` can be found at `https://rubigdata.github.io/bigdata-blog-2021-NoxDecima/`.
