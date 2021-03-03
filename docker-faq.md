@@ -36,6 +36,16 @@ Now test for success:
 docker run hello-world
 ```
 
+__Q3:__ I receive the error message `connect to host 434c982d9cb4 port 22: Connection refused`, what should I do?
+
+__A3:__
+
+Because we use a rather small docker image, the SSH deamon does not restart when restarting the docker. This has to be done manually, which you can do by issuing: 
+
+```
+sudo /opt/ssh/sbin/sshd
+```
+
 ---
 
 _Please add a Q&A pair when you have seen a question and know the answer!_
