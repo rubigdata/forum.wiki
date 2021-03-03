@@ -54,9 +54,9 @@ You can exchange files between the host and the container in three different way
 
  1. Use docker cp to copy files between a container and the local filesystem e.g.: `docker cp tmp.txt hello-hadoop:tmp.txt` which moves the file `tmp.txt` from your file system into the container. By swapping the parameters, `docker cp hello-hadoop:tmp.txt tmp.txt` you can move a file from the container to your file system.
 
-2. Use scp to copy files via lilo (the FNWI LInux LOgin server); your homedir in the terminal room is also mounted through NFS on lilo.
+2. Use `scp` to copy files via lilo (the FNWI LInux LOgin server); your homedir in the terminal room is also mounted through NFS on lilo.
 
- 3. Third option, not possible in the Huygens terminal rooms: Create a directory ${HOME}/bigdata in your homedir that you share with the Docker container using the -v flag to the docker run command.
+ 3. Third option, not possible in the Huygens terminal rooms: Create a directory `${HOME}/bigdata` in your homedir that you share with the Docker container using the `-v` flag to the docker run command.
 
 ---
 
