@@ -4,18 +4,15 @@ First of all, read [the Docker text about containers](https://www.docker.com/res
 
 ---
 
-__Q1:__ Starting `docker` in WSL2 gives an error message.
+#### Q1: Starting `docker` in WSL2 gives an error message.
 
-__A1:__
 Possible issues:
 1. You may need to do sudo docker - if so, add yourself to the docker group according to the instructions in __Q2__.
 1. The Docker server is not yet started - look in the system tray to find the Docker icon.
 
 ---
 
-__Q2:__ How do I put myself in the `docker` group?
-
-__A2:__
+#### Q2: How do I put myself in the `docker` group?
 
 Add the group if it does not yet exist:
 
@@ -36,9 +33,9 @@ Now test for success:
 docker run hello-world
 ```
 
-__Q3:__ I receive the error message `connect to host 434c982d9cb4 port 22: Connection refused`, what should I do?
+---
 
-__A3:__
+#### Q3: I receive the error message `connect to host 434c982d9cb4 port 22: Connection refused`, what should I do?
 
 Because we use a rather small docker image, the SSH deamon does not restart when restarting the docker. This has to be done manually, which you can do by issuing: 
 
@@ -46,9 +43,9 @@ Because we use a rather small docker image, the SSH deamon does not restart when
 sudo /opt/ssh/sbin/sshd
 ```
 
-__Q4:__ How do I put/get files from/to the docker container?
+---
 
-__A4:__ 
+#### Q4: How do I put/get files from/to the docker container?
 
 You can exchange files between the host and the container in three different ways:
 
