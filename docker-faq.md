@@ -47,7 +47,7 @@ sudo /opt/ssh/sbin/sshd
 
 #### Q4: How do I put/get files from/to the docker container?
 
-You can exchange files between the host and the container in three different ways:
+You can exchange files between the host and the container in many different ways:
 
  1. Use docker cp to copy files between a container and the local filesystem e.g.: `docker cp tmp.txt hello-hadoop:tmp.txt` which moves the file `tmp.txt` from your file system into the container. By swapping the parameters, `docker cp hello-hadoop:tmp.txt tmp.txt` you can move a file from the container to your file system.
 
