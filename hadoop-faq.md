@@ -2,10 +2,26 @@
 
 ---
 
-
 #### Q1: I receive the error message `connect to host 434c982d9cb4 port 22: Connection refused`, what should I do?
 
 Because we use a rather small docker image, the SSH deamon does not restart when restarting the docker. This has to be done manually, which you can do by issuing: 
 
 ```
 sudo /opt/ssh/sbin/sshd
+```
+
+---
+
+#### Q2: Map Reduce job submitted with yarn starts and then stalls at XX%
+
+_This problem is not completely understood, but we have a workaround._
+
+__Diagnosis:__
+
++ The job starts after `yarn jar` command, reports reaching 0%, maybe a higher percentage too, but no matter how long you wait, there's no real progress.
++ When you inspect the datanode logs (in `/opt/hadoop/logs`), you find many messages like this:
+```
+Detected pause in JVM or host machine (eg GC): pause of approximately 4477ms
+```
+
+If this is your problem, try the [workaround](yarn-stall-workaround) to disable yarn.
