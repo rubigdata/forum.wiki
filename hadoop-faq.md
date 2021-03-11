@@ -12,7 +12,9 @@ sudo /opt/ssh/sbin/sshd
 
 ---
 
-#### Q2: Map Reduce job submitted with yarn starts and then stalls at XX%
+#### Q2: Map Reduce job submitted with yarn starts, but then stalls at XX% and continuously retries to connect again
+
+![stalls-at-xx](https://github.com/rubigdata/forum-2021/blob/main/image.png?raw=true)
 
 _This problem is not completely understood, but we have a workaround._
 
