@@ -18,10 +18,11 @@ _This problem is not completely understood, but we have a workaround._
 
 __Diagnosis:__
 
++ Running Docker along WLS2 with a machine that does not have huge resources
 + The job starts after `yarn jar` command, reports reaching 0%, maybe a higher percentage too, but no matter how long you wait, there's no real progress.
 + When you inspect the datanode logs (in `/opt/hadoop/logs`), you find many messages like this:
 ```
 Detected pause in JVM or host machine (eg GC): pause of approximately 4477ms
 ```
 
-If this is your problem, try the [workaround](yarn-stall-workaround) to disable yarn.
+If this looks like your problem, try the [workaround](yarn-stall-workaround) to disable yarn.
