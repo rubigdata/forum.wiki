@@ -46,3 +46,8 @@ Try to start the history server manually and try again:
 
     mr-jobhistory-daemon.sh start historyserver
 
+---
+
+#### Q4: Name node is in safe mode
+
+_TODO_
