@@ -31,3 +31,18 @@ If this looks like your problem, try one of the known workarounds:
 
 + use the [less resource-hungry configuration](yarn-less-resources), the recommended approach (easiest);
 + [disable yarn](yarn-stall-workaround).
+
+---
+
+#### Q3: After Map-reduce job fails, cannot connect to history server
+
+_This problem is not completely understood, but we have a workaround._
+
+__Diagnosis:__
+
++ Job submission seems to complete, a mapper completes or fails, but then a series of error messages appear that complain about connecting to the history server
+
+Try to start the history server manually and try again: 
+
+    mr-jobhistory-daemon.sh start historyserver`
+
