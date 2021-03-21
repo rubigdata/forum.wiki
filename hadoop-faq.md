@@ -59,3 +59,10 @@ __Other options:__
 A different solution is to modify `hdfs-site.xml` to specify a different `dfs.namenode.name.dir` where you do have space available.
 
 You can find the source of the error in the logs, check with `cd /opt/hadoop/etc/hadoop ; tail hadoop-hadoop-namenode-*.log`.
+
+---
+
+#### Q5: Troubleshooting assistance
+
+If you have trouble running Map Reduce job that are not yet addressed in the rest of the FAQ, please help us diagnose the root 
+of the problem in more detail using the commands in the [troubleshooting HDFS guide](https://rubigdata.github.io/course/assignments/A2-troubleshooting.html).
