@@ -27,4 +27,7 @@ __Diagnosis:__
 Detected pause in JVM or host machine (eg GC): pause of approximately 4477ms
 ```
 
-If this looks like your problem, try the [workaround](yarn-stall-workaround) to disable yarn.
+If this looks like your problem, try one of the known workarounds:
+
++ use the [less resource-hungry configuration](yarn-less-resources), the recommended approach (easiest);
++ [disable yarn](yarn-stall-workaround).
