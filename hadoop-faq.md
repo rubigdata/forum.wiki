@@ -44,5 +44,5 @@ __Diagnosis:__
 
 Try to start the history server manually and try again: 
 
-    mr-jobhistory-daemon.sh start historyserver`
+    mr-jobhistory-daemon.sh start historyserver
 
