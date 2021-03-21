@@ -23,5 +23,6 @@ Feel free to help create a useful resource for this and future cohorts of studen
 + [Hadoop](hadoop-faq)
     1. [I receive the error message connect to host 434c982d9cb4 port 22: Connection refused, what should I do?](hadoop-faq#q1-i-receive-the-error-message-connect-to-host-434c982d9cb4-port-22-connection-refused-what-should-i-do)
     2. [Map Reduce job submitted with yarn starts, but then stalls at XX% and continuously retries to connect](hadoop-faq#q2-map-reduce-job-submitted-with-yarn-starts-and-then-stalls-at-xx-and-continuously-retries-to-connect)
+    3. [After map reduce job fails, cannot connect to history server](hadoop-faq#q3-after-map-reduce-job-fails-cannot-connect-to-history-server)
 
 _Feel free to add topics to the list and start a new FAQ._
