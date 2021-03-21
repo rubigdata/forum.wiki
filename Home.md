@@ -25,5 +25,6 @@ Feel free to help create a useful resource for this and future cohorts of studen
     2. [Map Reduce job submitted with yarn starts, but then stalls at XX% and continuously retries to connect](hadoop-faq#q2-map-reduce-job-submitted-with-yarn-starts-and-then-stalls-at-xx-and-continuously-retries-to-connect)
     3. [After map reduce job fails, cannot connect to history server](hadoop-faq#q3-after-map-reduce-job-fails-cannot-connect-to-history-server)
     4. [Name node is in safe mode](hadoop-faq#q4-name-node-is-in-safe-mode)
+    5. [Troubleshooting assistance](hadoop-faq#q5-troubleshooting-assistance)
 
 _Feel free to add topics to the list and start a new FAQ._
