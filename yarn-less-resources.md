@@ -10,11 +10,19 @@ Create your container from the updated assignment 2 course image, `rubigdata/cou
 docker create --name hello-hadoop -it -p 8088:8088 -p 9870:9870 rubigdata/course:a2-v2
 ```
 
-For the rest, you can follow the tutorial without further modifications.
+You can then follow the tutorial without any other modifications.
 
-If you get the error `Error response from daemon: Conflict. The container name "/hello-hadoop" is already in use`, you should of course remove the previous container using `docker rm hello-hadoop`; do make sure that you copy files (e.g., your adapted `WordCount.java`) that you created inside the container into the local filesystem before you remove it though!
+### Troubleshouting
 
-## What's new?
+If you get the error `Error response from daemon: Conflict. The container name "/hello-hadoop" is already in use`, when you create the new course container, you should of course remove the previous container. Copy your files (e.g., an adapted `WordCount.java`) from the container into the local filesystem before you remove it; then issue:
+
+    docker rm hello-hadoop
+
+If your available diskspace is also rather low, you may want to manually remove the previous image:
+
+    docker rmi rubigdata/course:a2
+
+### What's new?
 
 The resources that `yarn` can claim for Map Reduce jobs have been significantly lowered in the `yarn-site.xml` and `mapred-site.xml` files in `/opt/hadoop/etc/hadoop` in the container.
 
