@@ -44,10 +44,18 @@ __Diagnosis:__
 
 Try to start the history server manually and try again: 
 
-    mr-jobhistory-daemon.sh start historyserver
+    mapred historyserver
 
 ---
 
 #### Q4: Name node is in safe mode
 
-_TODO_
+Usually, the error is due to lack of disk space; check using `df -h` what the available space is on the directory where the namenode stores its data, that you can request using `hdfs getconf -confKey dfs.namenode.name.dir`. If that shows a `Use%` of `100%`, clean up some space so the namenode can be taken out of safe mode:
+
+    hdfs dfsadmin -safemode leave
+
+__Other options:__
+
+A different solution is to modify `hdfs-site.xml` to specify a different `dfs.namenode.name.dir` where you do have space available.
+
+You can find the source of the error in the logs, check with `cd /opt/hadoop/etc/hadoop ; tail hadoop-hadoop-namenode-*.log`.
