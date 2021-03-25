@@ -27,6 +27,6 @@ Feel free to help create a useful resource for this and future cohorts of studen
     4. [Name node is in safe mode](hadoop-faq#q4-name-node-is-in-safe-mode)
     5. [Troubleshooting assistance](hadoop-faq#q5-troubleshooting-assistance)
 + [Spark](spark-faq)
-    1. Hurray, no FAQ yet!
+    1. [Zeppelin terminal on http://localhost:9001/ is not loading](spark-faq#zeppelin-terminal-on-https//localhost:9001-is-not-loading)
 
 _Feel free to add topics to the list and start a new FAQ._
