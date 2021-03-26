@@ -14,6 +14,6 @@ This group might already exist, that is not a problem. Next, add your username t
 
 ```sudo usermod -aG docker $USER```
 
-`$USER` is recognized by linux and will be replaced by the current logged in user. If you want to add another user, you can replace $USER by the username.
+`$USER` is recognized by linux and will be replaced by the current logged in user. If you want to add another user, you can replace `$USER` by the username.
 
 You should now be able to run docker without `sudo`, and also be able to open http://localhost:9001/ in your browser (after running `docker start hey-spark`).
