@@ -12,7 +12,9 @@ Possible issues:
 
 ---
 
-#### Q2: How do I put myself in the `docker` group?
+#### Q2: How do I put myself in the `docker` group? (and why should  I)
+
+Adding your username to the docker group will allow you to run docker commands with your user account instead of as `root`. This means you won't have to type `sudo` in front of each docker command you use (and as a result, you don't have to type in your account password for every command). Additionally, it will avoid issues with Spark and Zeppelin web interfaces later.
 
 Add the group if it does not yet exist:
 
