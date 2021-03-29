@@ -16,7 +16,7 @@ Feel free to help create a useful resource for this and future cohorts of studen
     2. [When to use add, commit and push etc.. and what does it all mean?](git-faq#q2-when-to-use-add-commit-push-etc-and-what-does-this-all-mean)
 + [Docker](docker-faq)
     1. [Starting docker in WSL2 gives an error message](docker-faq#q1-starting-docker-in-wsl2-gives-an-error-message)
-    2. [How do I put myself in the docker group](docker-faq#q2-how-do-i-put-myself-in-the-docker-group) 
+    2. [How do I put myself in the docker group (and why should I?)](docker-faq#q2-how-do-i-put-myself-in-the-docker-group) 
     3. [I receive the error message connect to host 434c982d9cb4 port 22: Connection refused, what should I do?](docker-faq#q3-i-receive-the-error-message-connect-to-host-434c982d9cb4-port-22-connection-refused-what-should-i-do)
     4. [How do I put/get files from/to the docker container?](docker-faq#q4-how-do-i-putget-files-fromto-the-docker-container)
 + [WSL2](wsl2-faq)
