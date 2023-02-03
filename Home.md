@@ -15,6 +15,7 @@ Feel free to help create a useful resource for this and future cohorts of studen
     5. [Can I use `podman` instead of `docker`?](docker-faq#q5-podman-instead-of-docker)
 + [WSL2](wsl2-faq)
 + [VPN](vpn-faq)
+    1. [How to setup Science VPN](vpn-faq#q1-how-to-setup-science-vpn-fnwi)
 + [Hadoop](hadoop-faq)
     1. [Map Reduce job submitted with yarn starts, but then stalls at XX% and continuously retries to connect](hadoop-faq#q2-map-reduce-job-submitted-with-yarn-starts-and-then-stalls-at-xx-and-continuously-retries-to-connect)
     2. [After map reduce job fails, cannot connect to history server](hadoop-faq#q3-after-map-reduce-job-fails-cannot-connect-to-history-server)
