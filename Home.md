@@ -1,4 +1,4 @@
-# RU Big Data 2021 Wiki
+# RU Big Data Wiki
 Feel free to help create a useful resource for this and future cohorts of students!
 
 ## Frequently Asked Questions
