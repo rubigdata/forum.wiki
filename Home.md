@@ -5,6 +5,8 @@ Feel free to help create a useful resource for this and future cohorts of studen
 
 + [UNIX](unix-faq)
     1. [Do you know of good resources to improve my UNIX skills?](unix-faq#q1-do-you-know-of-good-resources-to-improve-my-unix-skills)
++ [Huygens PCs](hg-faq)
+    1. [How can I run docker containers using `podman` on the PCs in the Huygens terminal rooms?](hg-faq#docker-podman)
 + [Docker](docker-faq)
     1. [Starting docker in WSL2 gives an error message](docker-faq#q1-starting-docker-in-wsl2-gives-an-error-message)
     2. [How do I put myself in the docker group (and why should I?)](docker-faq#q2-how-do-i-put-myself-in-the-docker-group) 
