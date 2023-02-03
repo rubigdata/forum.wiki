@@ -5,15 +5,6 @@ Feel free to help create a useful resource for this and future cohorts of studen
 
 + [UNIX](unix-faq)
     1. [Do you know of good resources to improve my UNIX skills?](unix-faq#q1-do-you-know-of-good-resources-to-improve-my-unix-skills)
-+ [Github (blogpost)](github-faq)
-    1. [How do I find rendered pages?](github-faq#q1-how-do-i-find-rendered-pages)
-    2. [How do I link between pages on my rendered HTML blog?](github-faq#q2-how-do-i-link-between-pages-on-my-rendered-html-blog)
-    3. [How do I show images on my rendered HTML blog?](github-faq#q3-how-do-i-show-images-on-my-rendered-html-blog)
-    4. [How do I know if rendering has completed?](github-faq#q4-how-do-i-know-if-rendering-has-completed)
-    5. [How do I run Jekyll?](github-faq#q5-how-do-i-run-jekyll)
-+ [Git](git-faq)
-    1. [What is the URL and command to clone my repository?](git-faq#q1-what-is-the-url-and-command-to-clone-my-repository)
-    2. [When to use add, commit and push etc.. and what does it all mean?](git-faq#q2-when-to-use-add-commit-push-etc-and-what-does-this-all-mean)
 + [Docker](docker-faq)
     1. [Starting docker in WSL2 gives an error message](docker-faq#q1-starting-docker-in-wsl2-gives-an-error-message)
     2. [How do I put myself in the docker group (and why should I?)](docker-faq#q2-how-do-i-put-myself-in-the-docker-group) 
@@ -28,5 +19,7 @@ Feel free to help create a useful resource for this and future cohorts of studen
     5. [Troubleshooting assistance](hadoop-faq#q5-troubleshooting-assistance)
 + [Spark](spark-faq)
     1. [Zeppelin terminal on http://localhost:9001/ is not loading](spark-faq#zeppelin-terminal-on-https//localhost:9001-is-not-loading)
+
+More FAQ info, related to topics from previous years of the course, is available in [the old FAQ](old-faq) page.
 
 _Feel free to add topics to the list and start a new FAQ._
