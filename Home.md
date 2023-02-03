@@ -14,14 +14,14 @@ Feel free to help create a useful resource for this and future cohorts of studen
     4. [How do I put/get files from/to the docker container?](docker-faq#q4-how-do-i-putget-files-fromto-the-docker-container)
 + [WSL2](wsl2-faq)
 + [Hadoop](hadoop-faq)
-    1. [I receive the error message connect to host 434c982d9cb4 port 22: Connection refused, what should I do?](hadoop-faq#q1-i-receive-the-error-message-connect-to-host-434c982d9cb4-port-22-connection-refused-what-should-i-do)
-    2. [Map Reduce job submitted with yarn starts, but then stalls at XX% and continuously retries to connect](hadoop-faq#q2-map-reduce-job-submitted-with-yarn-starts-and-then-stalls-at-xx-and-continuously-retries-to-connect)
-    3. [After map reduce job fails, cannot connect to history server](hadoop-faq#q3-after-map-reduce-job-fails-cannot-connect-to-history-server)
-    4. [Name node is in safe mode](hadoop-faq#q4-name-node-is-in-safe-mode)
+    1. [Map Reduce job submitted with yarn starts, but then stalls at XX% and continuously retries to connect](hadoop-faq#q2-map-reduce-job-submitted-with-yarn-starts-and-then-stalls-at-xx-and-continuously-retries-to-connect)
+    2. [After map reduce job fails, cannot connect to history server](hadoop-faq#q3-after-map-reduce-job-fails-cannot-connect-to-history-server)
+    3. [Name node is in safe mode](hadoop-faq#q4-name-node-is-in-safe-mode)
+    4. [I receive the error message connect to host 434c982d9cb4 port 22: Connection refused, what should I do?](hadoop-faq#q1-i-receive-the-error-message-connect-to-host-434c982d9cb4-port-22-connection-refused-what-should-i-do)
     5. [Troubleshooting assistance](hadoop-faq#q5-troubleshooting-assistance)
 + [Spark](spark-faq)
     1. [Zeppelin terminal on http://localhost:9001/ is not loading](spark-faq#zeppelin-terminal-on-https//localhost:9001-is-not-loading)
 
-More FAQ info, related to topics from previous years of the course, is available in [the old FAQ](old-faq) page.
-
 _Feel free to add topics to the list and start a new FAQ._
+
+More FAQ info, related to topics from previous years of the course, is available in [the old FAQ](old-faq) page.
