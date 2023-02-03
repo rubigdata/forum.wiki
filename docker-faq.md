@@ -61,4 +61,13 @@ You can exchange files between the host and the container in many different ways
 
 ---
 
+#### Q5: Podman instead of Docker
+
+1. [Install podman](https://podman.io/getting-started/installation)
+1. In some distributions, add the package `podman-docker` for convenience - then you do not even have to type `podman` instead of `docker` and everything works exactly as in the assignment instructions
+1. Check if you need to do the same (moving containers to another location) as on the Huygens machines, by reading the [Huygens FAQ]()
+
+
+---
+
 _Please add a Q&A pair when you have seen a question and know the answer!_
