@@ -1,4 +1,4 @@
-# UNIX FAQ
+# VPN FAQ
 
 _Things may not always work correctly when using eduVPN instead of Science VPN. We do not yet fully understand when there is a difference. If you have trouble connecting even after activating VPN, then try to follow these instructions to use the Science faculty's VPN instead._
 
