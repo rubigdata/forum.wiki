@@ -9,5 +9,6 @@ Information from the FAQ from 2021 and earlier that is less relevant for the cur
 + [Git](git-faq) (course prior to 2022)
     1. [What is the URL and command to clone my repository?](git-faq#q1-what-is-the-url-and-command-to-clone-my-repository)
     2. [When to use add, commit and push etc.. and what does it all mean?](git-faq#q2-when-to-use-add-commit-push-etc-and-what-does-this-all-mean)
++ [WSL2](wsl2-faq)
 + [Yarn with less resources](yarn-less-resources) (2021 fix)
 + [Yarn stall workaround](yarn-stall-workaround) (2021 fix)
