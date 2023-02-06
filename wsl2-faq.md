@@ -1,6 +1,6 @@
 # WSL2
 
-_Most of the information on this page is outdated, we recommend to first try the links provided in the assignment text._
+_Most of the information on this page is outdated, we recommend to first try the links provided in Assignment 1 (2023)._
 
 Links that helped resolve some of your problems installing WSL2:
 
