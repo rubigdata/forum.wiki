@@ -61,6 +61,12 @@ You can exchange files between the host and the container in many different ways
 
 ---
 
+#### Q4.5: I'm using WSL2 and can't find my files in Linux!
+
+At the risk of oversimplifying, the files/directories visible in the Linux environment are located in a folder somewhere in your Windows file system (actually, a virtual drive but that's more technical detail than necessary), and Linux can't see anything "outside" of that folder. To find said folder, run `explorer.exe .` in Linux, which will open an explorer window in the location of your Linux files. for a somewhat longer explanation, click [this link](https://www.howtogeek.com/426749/how-to-access-your-linux-wsl-files-in-windows-10/). To get files to and from Linux, simply copy them from their source to the Linux location (or vice versa). You can edit files directly in the Linux folder as well.
+
+---
+
 #### Q5: Podman instead of Docker
 
 1. [Install podman](https://podman.io/getting-started/installation)
