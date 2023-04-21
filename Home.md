@@ -12,6 +12,7 @@ Feel free to help create a useful resource for this and future cohorts of studen
     2. [How do I put myself in the docker group (and why should I?)](docker-faq#q2-how-do-i-put-myself-in-the-docker-group) 
     3. [I receive the error message connect to host 434c982d9cb4 port 22: Connection refused, what should I do?](docker-faq#q3-i-receive-the-error-message-connect-to-host-434c982d9cb4-port-22-connection-refused-what-should-i-do)
     4. [How do I put/get files from/to the docker container?](docker-faq#q4-how-do-i-putget-files-fromto-the-docker-container)
+    4.5. [I'm using WSL2 and can't find my files in Linux!](docker-faq#q45-im-using-wsl2-and-cant-find-my-files-in-linux)
     5. [Can I use `podman` instead of `docker`?](docker-faq#q5-podman-instead-of-docker)
 + [VPN](vpn-faq)
     1. [How to setup Science VPN](vpn-faq#q1-how-to-setup-science-vpn-fnwi)
