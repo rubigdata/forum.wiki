@@ -15,6 +15,15 @@ mv $HOME/.local/share/containers /scratch/$USER
 ln -s /scratch/$USER/containers $HOME/.local/share
 ```
 
+Configure `podman` to use the `overlay` filesystem by creating file `$HOME/.config/containers/storage.conf` with the following contents:
+
+```
+[storage]
+
+# Default Storage Driver, Must be set for proper operation.
+driver = "overlay"
+```
+
 Now, you can use the commands to pull the image and create a container using `podman` instead of `docker` as follows:
 
 ```
